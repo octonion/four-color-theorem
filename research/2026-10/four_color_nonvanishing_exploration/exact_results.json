@@ -1,0 +1,102 @@
+{
+  "graph_checks": {
+    "tetrahedron_K4": {
+      "n": 4,
+      "m": 6,
+      "Q_coefficients": {
+        "1": -4,
+        "2": 8,
+        "3": -5,
+        "4": 1
+      },
+      "Z": 96,
+      "chi_4": 24
+    },
+    "triangular_bipyramid": {
+      "n": 5,
+      "m": 9,
+      "Q_coefficients": {
+        "1": 8,
+        "2": -20,
+        "3": 18,
+        "4": -7,
+        "5": 1
+      },
+      "Z": 384,
+      "chi_4": 24
+    },
+    "octahedron": {
+      "n": 6,
+      "m": 12,
+      "Q_coefficients": {
+        "1": -208,
+        "2": 420,
+        "3": -284,
+        "4": 83,
+        "5": -12,
+        "6": 1
+      },
+      "Z": 6144,
+      "chi_4": 96
+    },
+    "nonplanar_K5": {
+      "n": 5,
+      "m": 10,
+      "Q_coefficients": {
+        "1": -16,
+        "2": 20,
+        "4": -5,
+        "5": 1
+      },
+      "Z": 0,
+      "chi_4": 0
+    },
+    "nonplanar_K3_3": {
+      "n": 6,
+      "m": 9,
+      "Q_coefficients": {
+        "1": -100,
+        "2": 204,
+        "3": -147,
+        "4": 51,
+        "5": -9,
+        "6": 1
+      },
+      "Z": 3360,
+      "chi_4": 420
+    }
+  },
+  "projection_checks": [
+    {
+      "symplectic_half_dimension": 0,
+      "matrix_size": 1,
+      "nonzero_eigenvalue": 1,
+      "rank": 1
+    },
+    {
+      "symplectic_half_dimension": 1,
+      "matrix_size": 3,
+      "nonzero_eigenvalue": -3,
+      "rank": 2
+    },
+    {
+      "symplectic_half_dimension": 2,
+      "matrix_size": 15,
+      "nonzero_eigenvalue": 12,
+      "rank": 5
+    },
+    {
+      "symplectic_half_dimension": 3,
+      "matrix_size": 135,
+      "nonzero_eigenvalue": -72,
+      "rank": 15
+    }
+  ],
+  "orthogonality_counterexample": {
+    "pairing": 0,
+    "squared_norms": [
+      6144,
+      2064
+    ]
+  }
+}
